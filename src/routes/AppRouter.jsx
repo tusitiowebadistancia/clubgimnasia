@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+import { Navigate, Routes, Route } from "react-router-dom";
 
 import Home from "../pages/home";
 import Bowling from "../pages/Bowling";
@@ -24,7 +24,6 @@ import AdminProducts from "../admin/AdminProducts";
 import AdminAdvertising from "../admin/AdminAdvertising";
 import AdminVenues from "../admin/AdminVenues";
 import AdminConfiguration from "../admin/AdminConfiguration";
-import AdminPromotions from "../admin/AdminPromotions";
 import AdminOrders from "../admin/AdminOrders";
 
 import MainLayout from "../components/layout/MainLayout";
@@ -51,7 +50,7 @@ export default function AppRouter() {
           <Route path="publicidad" element={<AdminAdvertising />} />
            <Route path="mesas" element={<AdminVenues />} />
             <Route path="configuracion" element={<AdminConfiguration />} />
-             <Route path="promociones" element={<AdminPromotions />} />
+              <Route path="promociones" element={<Navigate to="/admin" replace />} />
              <Route path="pedidos" element={<AdminOrders />} />
         </Route>
 
