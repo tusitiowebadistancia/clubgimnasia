@@ -1252,11 +1252,6 @@ html[data-site-theme="light"] body[data-public-site] .bowling-includes-day {
   object-fit: cover;
 }
 
-.pizza-circle--home.pizza-circle-position-0 { left: 7%; top: 12%; }
-.pizza-circle--home.pizza-circle-position-1 { right: 8%; top: 16%; }
-.pizza-circle--home.pizza-circle-position-2 { bottom: 10%; left: 9%; }
-.pizza-circle--home.pizza-circle-position-3 { right: 10%; bottom: 11%; }
-
 .pizza-circle--bowling.pizza-circle-position-0 { top: 13%; left: 8%; }
 .pizza-circle--bowling.pizza-circle-position-1 { top: 15%; right: 9%; }
 .pizza-circle--bowling.pizza-circle-position-2 { bottom: 10%; left: 12%; }
@@ -1284,19 +1279,15 @@ html[data-site-theme="light"] body[data-public-site] .bowling-includes-day {
     padding: 0.22rem;
   }
 
-  .pizza-circle--home.pizza-circle-position-0,
   .pizza-circle--bowling.pizza-circle-position-0,
   .pizza-circle--eventos.pizza-circle-position-0 { left: 5%; top: 8%; }
 
-  .pizza-circle--home.pizza-circle-position-1,
   .pizza-circle--pool.pizza-circle-position-0,
   .pizza-circle--eventos.pizza-circle-position-1 { right: 5%; top: 8%; }
 
-  .pizza-circle--home.pizza-circle-position-2,
   .pizza-circle--pool.pizza-circle-position-1,
   .pizza-circle--eventos.pizza-circle-position-2 { bottom: 7%; left: 5%; }
 
-  .pizza-circle--home.pizza-circle-position-3,
   .pizza-circle--bowling.pizza-circle-position-1,
   .pizza-circle--pool.pizza-circle-position-2,
   .pizza-circle--eventos.pizza-circle-position-3 { right: 5%; bottom: 7%; }

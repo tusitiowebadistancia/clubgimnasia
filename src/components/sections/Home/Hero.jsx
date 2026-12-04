@@ -1,7 +1,6 @@
 import Reveal from "../../common/Reveal";
 import NeonClubLogo from "../../common/NeonClubLogo";
 import PrimaryButton from "../../common/PrimaryButton";
-import AnimatedPizzaCircle from "../../common/AnimatedPizzaCircle";
 
 import heroImg from "../../../assets/images/hero.jpg";
 
@@ -14,7 +13,6 @@ export default function Hero() {
       />
 
        <div className="absolute inset-0 bg-black/60" />
-       <AnimatedPizzaCircle variant="home" />
 
        <Reveal className="relative z-10 px-4 text-center">
         <NeonClubLogo />
