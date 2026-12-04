@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import { ClipboardList, Home, LayoutDashboard, LogOut, Menu, PackageSearch, RefreshCw, Settings, TableProperties, X } from "lucide-react";
+import { Home, LayoutDashboard, LogOut, Menu, PackageSearch, RefreshCw, Settings, TableProperties, X } from "lucide-react";
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { adminRequest } from "./api";
 
-const navigation = [{ to: "/admin", label: "Resumen", icon: LayoutDashboard, end: true }, { to: "/admin/productos", label: "Productos", icon: PackageSearch }, { to: "/admin/pedidos", label: "Pedidos", icon: ClipboardList }, { to: "/admin/mesas", label: "Mesas y barras", icon: TableProperties }, { to: "/admin/configuracion", label: "Configuración", icon: Settings }];
+const navigation = [{ to: "/admin", label: "Resumen", icon: LayoutDashboard, end: true }, { to: "/admin/productos", label: "Productos", icon: PackageSearch }, { to: "/admin/mesas", label: "Mesas y barras", icon: TableProperties }, { to: "/admin/configuracion", label: "Configuración", icon: Settings }];
 
 export default function AdminLayout() {
   const navigate = useNavigate();

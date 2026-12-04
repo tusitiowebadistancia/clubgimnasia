@@ -23,7 +23,6 @@ import AdminDashboard from "../admin/AdminDashboard";
 import AdminProducts from "../admin/AdminProducts";
 import AdminVenues from "../admin/AdminVenues";
 import AdminConfiguration from "../admin/AdminConfiguration";
-import AdminOrders from "../admin/AdminOrders";
 
 import MainLayout from "../components/layout/MainLayout";
 
@@ -50,7 +49,7 @@ export default function AppRouter() {
            <Route path="mesas" element={<AdminVenues />} />
             <Route path="configuracion" element={<AdminConfiguration />} />
               <Route path="promociones" element={<Navigate to="/admin" replace />} />
-             <Route path="pedidos" element={<AdminOrders />} />
+              <Route path="pedidos" element={<Navigate to="/admin" replace />} />
         </Route>
 
         <Route
