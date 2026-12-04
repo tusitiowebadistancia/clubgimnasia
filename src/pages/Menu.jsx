@@ -4,7 +4,6 @@ import { ShoppingCart, Send, X, Plus, Minus, Sparkles } from "lucide-react";
 import MenuCard from "../components/sections/menu/MenuCard.jsx";
 import Header from "../components/layout/Header.jsx";
 import Footer from "../components/layout/Footer.jsx";
-import CampaignVideoStrip from "../components/common/CampaignVideoStrip.jsx";
 
 import {
   buildWhatsAppMessage,
@@ -396,8 +395,6 @@ export default function Menu() {
             {venueLoading ? "Verificando ubicación…" : venue ? <>Bienvenido, estás en <strong className="text-cyan-300">{venue.label}</strong>. Agregá al carrito y enviá el pedido por WhatsApp con la ubicación identificada.</> : venueError || "Estás viendo el menú general. Escaneá un QR activo para enviar pedidos por WhatsApp."}
           </p>
         </div>
-
-        <CampaignVideoStrip placement="MENU_AFTER_INTRO" />
 
         <div className="mx-auto max-w-7xl px-4 pb-16 md:px-6">
           <div className="grid gap-6">

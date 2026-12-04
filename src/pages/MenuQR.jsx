@@ -1,6 +1,5 @@
 import { useMemo, useState } from "react";
 import { buildMenuUrlForTable, TABLE_OPTIONS } from "../data/menuData";
-import CampaignVideoStrip from "../components/common/CampaignVideoStrip";
 
 export default function MenuQR() {
   const [selectedTable, setSelectedTable] = useState("1");
@@ -176,7 +175,6 @@ export default function MenuQR() {
         </div>
       </div>
     </section>
-    <CampaignVideoStrip placement="MENU_QR_AFTER_GENERATOR" />
     </>
   );
 }

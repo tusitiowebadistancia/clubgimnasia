@@ -13,7 +13,6 @@ import Testimonials from "../components/sections/Home/Testimonials";
 import ScrollPinTransition from "../components/common/ScrollPinTransition";
 import CTASection from "../components/sections/Home/CTASection";
 import MobileVideoBanner from "../components/sections/Home/MobileVideoBanner";
-import CampaignVideoStrip from "../components/common/CampaignVideoStrip";
 //import MobileScrollGallery from "../components/sections/Home/MobileScrollGallery";
 
 export default function Home() {
@@ -29,11 +28,9 @@ export default function Home() {
       <Hero />
       <MobileVideoBanner />
       <ServicesPreview />
-       <CampaignVideoStrip placement="HOME_AFTER_SERVICES" />
        <ExperienceSection />
        <HomePromotions />
        <FeaturedPromos />
-      <CampaignVideoStrip placement="HOME_AFTER_PROMOS" />
       <InteractiveGallery />
       <WhyChooseUs />
       <Testimonials />
